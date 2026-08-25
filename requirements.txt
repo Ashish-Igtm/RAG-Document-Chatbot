@@ -1,0 +1,39 @@
+# Core
+python-dotenv
+requests
+pydantic
+
+# LangChain
+langchain
+langchain-community
+langchain-core
+langchain-text-splitters
+langchain-huggingface
+langchain-mistralai
+
+# Hugging Face
+transformers
+huggingface-hub
+sentence-transformers
+torch
+
+# Vector Database
+chromadb
+
+# Document Loading
+pypdf
+python-docx
+unstructured
+
+# Data Processing
+numpy
+pandas
+
+# UI
+streamlit
+
+# Mistral AI
+mistralai
+
+# Optional utilities
+tiktoken

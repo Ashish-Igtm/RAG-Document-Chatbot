@@ -1,0 +1,219 @@
+STATISTICS NOTES
+
+1. Mean
+Mean is the average value of a dataset.
+
+Formula:
+Mean = Σx / n
+
+Where:
+Σx = Sum of all values
+n = Number of values
+
+Example: 10, 20, 30
+Mean = (10 + 20 + 30) / 3 = 20
+
+
+2. Median
+Median is the middle value after arranging data in ascending or descending order.
+
+For odd number of values:
+Median = Middle value
+
+For even number of values:
+Median = (Middle value 1 + Middle value 2) / 2
+
+
+3. Mode
+Mode is the value that occurs most frequently in a dataset.
+
+Example:
+2, 3, 3, 4, 5
+Mode = 3
+
+
+4. Range
+Range measures the difference between the maximum and minimum values.
+
+Formula:
+Range = Maximum Value - Minimum Value
+
+
+5. Variance
+Variance measures how much the data values differ from the mean.
+
+Population Variance:
+σ² = Σ(x - μ)² / N
+
+Sample Variance:
+s² = Σ(x - x̄)² / (n - 1)
+
+
+6. Standard Deviation
+Standard deviation measures the spread of data around the mean.
+
+Formula:
+σ = √[Σ(x - μ)² / N]
+
+Higher standard deviation = More spread
+Lower standard deviation = Less spread
+
+
+7. Probability
+Probability measures the likelihood of an event.
+
+Formula:
+P(A) = Favorable Outcomes / Total Outcomes
+
+Probability always lies between 0 and 1.
+
+
+8. Conditional Probability
+Conditional probability is the probability of event A occurring given that event B has already occurred.
+
+Formula:
+P(A|B) = P(A ∩ B) / P(B)
+
+
+9. Correlation
+Correlation measures the strength and direction of the relationship between two variables.
+
+Pearson Correlation Coefficient:
+-1 ≤ r ≤ +1
+
+r = +1 → Perfect positive correlation
+r = -1 → Perfect negative correlation
+r = 0 → No linear correlation
+
+Important: Correlation does not imply causation.
+
+
+10. Z-Score
+Z-score tells how many standard deviations a value is away from the mean.
+
+Formula:
+z = (x - μ) / σ
+
+Where:
+x = Individual value
+μ = Mean
+σ = Standard deviation
+
+
+11. Normal Distribution
+Normal distribution is a symmetric, bell-shaped probability distribution.
+
+In a normal distribution:
+Mean = Median = Mode
+
+Empirical Rule:
+68% → Within ±1 standard deviation
+95% → Within ±2 standard deviations
+99.7% → Within ±3 standard deviations
+
+
+12. Hypothesis Testing
+Hypothesis testing is used to determine whether there is enough evidence to support a claim.
+
+Null Hypothesis (H₀):
+Represents no significant difference or effect.
+
+Alternative Hypothesis (H₁):
+Represents a significant difference or effect.
+
+If p-value < 0.05:
+Reject H₀
+
+If p-value ≥ 0.05:
+Fail to reject H₀
+
+
+13. P-Value
+P-value indicates how strongly the data provides evidence against the null hypothesis.
+
+Small p-value → Strong evidence against H₀
+Large p-value → Weak evidence against H₀
+
+
+14. Confidence Interval
+A confidence interval gives a range of plausible values for a population parameter.
+
+For a mean with known population standard deviation:
+
+CI = x̄ ± z(σ / √n)
+
+Where:
+x̄ = Sample mean
+z = Critical value
+σ = Population standard deviation
+n = Sample size
+
+
+15. Regression
+Regression is used to model and predict the relationship between variables.
+
+Simple Linear Regression:
+
+ŷ = b₀ + b₁x
+
+Where:
+ŷ = Predicted value
+b₀ = Intercept
+b₁ = Slope
+x = Independent variable
+
+
+16. R-Squared
+R² measures how much variation in the dependent variable is explained by the regression model.
+
+Formula:
+R² = 1 - (SSres / SStot)
+
+Higher R² generally indicates that the model explains more variation.
+
+
+17. Skewness
+Skewness measures the asymmetry of a distribution.
+
+Positive Skew → Long tail on the right
+Negative Skew → Long tail on the left
+Zero Skew → Approximately symmetric distribution
+
+
+18. Outliers
+An outlier is an unusually high or low observation.
+
+IQR Method:
+
+IQR = Q3 - Q1
+
+Lower Bound = Q1 - 1.5(IQR)
+Upper Bound = Q3 + 1.5(IQR)
+
+Values outside these bounds are potential outliers.
+
+
+19. Covariance
+Covariance measures how two variables change together.
+
+Positive covariance → Variables tend to increase together.
+Negative covariance → One tends to increase when the other decreases.
+
+
+20. Central Limit Theorem
+The Central Limit Theorem states that the sampling distribution of the sample mean approaches a normal distribution as the sample size becomes sufficiently large, even if the original population is not normally distributed.
+
+
+21. Common Statistical Tests
+
+T-Test:
+Used to compare means between groups.
+
+ANOVA:
+Used to compare means of three or more groups.
+
+Chi-Square Test:
+Used to analyze relationships between categorical variables.
+
+Correlation Test:
+Used to measure the relationship between numerical variables.

@@ -1,0 +1,25 @@
+# Virtual environment
+venv/
+.venv/
+
+# Environment variables / API keys
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Vector database / generated data
+vector store/
+Chroma/
+*.faiss
+*.pkl
+
+# IDE
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+.git
